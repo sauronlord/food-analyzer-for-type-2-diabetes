@@ -1,0 +1,355 @@
+id,category,item,cuisine_or_origin,form,risk_level,primary_concern,notes,was_category
+P001,grain,White polished rice,Pan-India,home,limit,high_glycemic_refined,Large portions raise post-meal glucose; pair with dal and vegetables,
+P002,grain,Basmati rice cooked,North Indian,home,limit,high_glycemic,Carb dense; portion control matters,
+P003,grain,Brown rice,Pan-India,home,prefer,fibre,Slower digestion; portion still counts,
+P004,grain,Parboiled rice (ukda),South Indian,home,limit,moderate_glycemic,GI varies by variety,
+P005,grain,Red rice (matta),Kerala,home,prefer,fibre,Higher fibre than white rice,
+P006,grain,Poha (flattened rice),Maharashtrian,home,limit,high_glycemic,Better with peanuts and vegetables,
+P007,grain,Upma (rava),South Indian,home,limit,refined_carb,Made from refined semolina,
+P008,grain,Suji (semolina),Pan-India,raw,limit,refined_carb,Refined wheat product,
+P009,grain,Maida (refined wheat flour),Pan-India,raw,avoid,refined_carb,Base of many bakery and fried items,
+P010,grain,Whole wheat atta,Pan-India,raw,moderate,fibre,Better than maida; portion control,
+P011,grain,Multigrain atta,Pan-India,packaged,moderate,label_check,Many are mostly refined wheat; check fibre on label,
+P012,grain,Bajra roti,North and West Indian,home,prefer,fibre,Good winter option,
+P013,grain,Jowar roti,Maharashtra and Karnataka,home,prefer,fibre,,
+P014,grain,Ragi roti (mudde),South Indian,home,prefer,fibre_calcium,,
+P015,beverage,Ragi malt (ragi ambali),South Indian,home,moderate,fibre,Watch added sugar or jaggery,grain
+P016,grain,Rolled oats (plain),Global and packaged,packaged,prefer,beta_glucan,,
+P017,grain,Flavoured instant oats,Global and packaged,packaged,limit,added_sugar,,
+P018,grain,White bread,Pan-India,packaged,avoid,refined_carb,,
+P019,grain,Brown or whole wheat bread,Pan-India,packaged,moderate,label_check,Check fibre and added sugar,
+P020,grain,Pav,Maharashtrian,packaged,limit,refined_carb,,
+P021,grain,Plain naan,North Indian,restaurant,limit,refined_maida,,
+P022,grain,Butter naan,North Indian,restaurant,avoid,refined_maida_fat,,
+P023,grain,Tandoori roti (atta),North Indian,restaurant,moderate,fibre,Check if made with maida,
+P024,grain,Plain paratha,North Indian,home,limit,refined_fat,,
+P025,grain,Aloo paratha,North Indian,home,limit,potato_fat,,
+P026,grain,Puri,Pan-India,home,avoid,deep_fried_refined,,
+P027,grain,Bhatura,North Indian,restaurant,avoid,deep_fried_maida,,
+P028,grain,Kulcha,North Indian,restaurant,limit,refined_maida,,
+P029,grain,Plain dosa (rice and urad),South Indian,home,moderate,fermented_carb,,
+P030,grain,Masala dosa,South Indian,restaurant,limit,potato_carb_fat,,
+P031,grain,Rava dosa,South Indian,restaurant,limit,refined_semolina_fat,,
+P032,grain,Idli,South Indian,home,moderate,fermented_rice_carb,Limit to 2 or 3 pieces,
+P033,grain,Ragi or millet idli,South Indian,home,prefer,fibre,,
+P034,mixed,Medu vada,South Indian,home,limit,deep_fried,,grain
+P035,grain,Uttapam,South Indian,home,limit,rice_carb,,
+P036,grain,Appam,Kerala,home,limit,rice_carb,,
+P037,grain,Pongal (rice and dal),South Indian,home,limit,rice_carb,,
+P038,grain,Pesarattu (green gram dosa),Andhra,home,prefer,protein_fibre,,
+P039,grain,Puttu,Kerala,home,moderate,rice_carb,,
+P040,grain,Kerala parotta,South Indian,restaurant,avoid,refined_maida_fat,,
+P041,grain,Sabudana (tapioca pearls),Maharashtrian and fasting,raw,avoid,very_high_glycemic,,
+P042,mixed,Sabudana khichdi,Maharashtrian,home,avoid,high_glycemic,,grain
+P043,mixed,Sabudana vada,Maharashtrian,home,avoid,deep_fried_high_glycemic,,grain
+P044,cereal,Corn flakes (plain),Pan-India,packaged,limit,high_glycemic,Check for added sugar,grain
+P045,cereal,Sweetened breakfast cereal,Pan-India,packaged,avoid,added_sugar,,grain
+P046,cereal,Muesli (unsweetened),Global and packaged,packaged,prefer,fibre,,grain
+P047,instant,Instant noodles (Maggi type),Pan-India,packaged,avoid,refined_carb_sodium,,grain
+P048,grain,Plain white pasta,Global and packaged,packaged,limit,refined_carb,,
+P049,grain,Whole wheat pasta,Global and packaged,packaged,moderate,fibre,,
+P050,grain,Vermicelli (sevai),North and South Indian,packaged,limit,refined_carb,,
+P051,grain,Rice noodles,Pan-India,packaged,limit,refined_carb,,
+P052,mixed,Bread pakora,North Indian,street,avoid,deep_fried_refined,,grain
+P053,mixed,Pav bhaji,Maharashtrian,restaurant,avoid,refined_maida_butter,,grain
+P054,mixed,Vada pav,Maharashtrian,street,avoid,deep_fried_refined,,grain
+P055,mixed,Misal pav,Maharashtrian,restaurant,limit,sprouts_good_pav_refined,,grain
+P056,mixed,Dhokla,Gujarati,home,moderate,fermented_besan,,grain
+P057,mixed,Khandvi,Gujarati,home,moderate,besan_dairy,,grain
+P058,grain,Thepla,Gujarati,home,moderate,atta_fat,,
+P059,snack,Khakhra,Gujarati,packaged,moderate,sodium,,grain
+P060,grain,Sattu roti or paratha,Bihar,home,prefer,protein_fibre,,
+P061,grain,Makki di roti,Punjab,home,moderate,fibre,,
+P062,mixed,Litti (wheat and sattu),Bihar,home,moderate,refined_fat,Chokha and ghee add fat,grain
+P063,mixed,Chhole kulche,North Indian,restaurant,limit,refined_maida,,grain
+P064,bakery,Biscuits made from refined flour,Pan-India,packaged,avoid,refined_carb_sugar,,grain
+P065,pulse,Rajma (kidney beans),North Indian,home,prefer,protein_fibre,,
+P066,pulse,Chole (chickpeas),North Indian,home,prefer,protein_fibre,Avoid pairing with bhature,
+P067,pulse,Chana dal,Pan-India,home,prefer,protein_fibre,,
+P068,pulse,Moong dal,Pan-India,home,prefer,low_glycemic,,
+P069,pulse,Masoor dal,Pan-India,home,prefer,protein_fibre,,
+P070,pulse,Toor dal,Pan-India,home,prefer,protein_fibre,,
+P071,pulse,Urad dal,Pan-India,home,moderate,protein_fibre,,
+P072,mixed,Dal makhani,North Indian,restaurant,limit,butter_cream,,
+P073,pulse,Sprouts (moong or matki),Pan-India,home,prefer,protein_fibre,,
+P074,pulse,Lobia (black-eyed peas),Pan-India,home,prefer,protein_fibre,,
+P075,pulse,Black chana,Pan-India,home,prefer,protein_fibre,,
+P076,pulse,Soya chunks,Pan-India,packaged,prefer,protein_fibre,,
+P077,pulse,Tofu,Global and packaged,packaged,prefer,protein,,
+P078,pulse,Besan (gram flour),Pan-India,raw,moderate,protein_fibre,,
+P079,mixed,Besan chilla,North Indian,home,moderate,protein_fibre,Use less oil,pulse
+P080,mixed,Kadhi,North Indian,home,moderate,besan_dairy,,pulse
+P081,mixed,Sambar,South Indian,home,prefer,lentil_vegetables,,pulse
+P082,mixed,Rasam,South Indian,home,prefer,low_calorie,,pulse
+P083,snack,Roasted papad,Pan-India,packaged,moderate,sodium,,pulse
+P084,snack,Fried papad,Pan-India,packaged,limit,fried_sodium,,pulse
+P085,snack,Masala papad,Pan-India,restaurant,limit,fried_sodium,,pulse
+P086,dairy,Full-fat milk,Pan-India,home,moderate,saturated_fat,,
+P087,dairy,Toned milk,Pan-India,packaged,moderate,,,
+P088,dairy,Skimmed milk,Pan-India,packaged,prefer,,,
+P089,dairy,Plain curd (dahi),Pan-India,home,prefer,,,
+P090,beverage,Sweet lassi,North Indian,restaurant,avoid,added_sugar,,dairy
+P091,beverage,Salted lassi or chaas,North Indian,home,prefer,,,dairy
+P092,beverage,Buttermilk (chaas),Pan-India,home,prefer,,,dairy
+P093,dairy,Paneer,North Indian,packaged,prefer,protein_fat,,
+P094,mixed,Paneer butter masala,North Indian,restaurant,limit,cream_butter,,dairy
+P095,mixed,Palak paneer,North Indian,home,prefer,,,dairy
+P096,dairy,Processed cheese,Global and packaged,packaged,limit,sodium_saturated_fat,,
+P097,dairy,Ghee,Pan-India,home,limit,saturated_fat,,
+P098,dairy,Butter,Pan-India,packaged,limit,saturated_fat,,
+P099,dairy,Khoya,North Indian,raw,limit,sugar_fat,Base of many mithai,
+P100,ice,Ice cream,Pan-India,packaged,avoid,added_sugar,,dairy
+P101,ice,Kulfi,North Indian,street,avoid,added_sugar,,dairy
+P102,mixed,Curd rice,South Indian,home,limit,rice_carb,,dairy
+P103,dairy,Cucumber raita (plain),North Indian,home,prefer,,,
+P104,sweet,Gulab jamun,Pan-India,sweet,avoid,high_sugar_refined,,
+P105,sweet,Rasgulla,Bengali,sweet,avoid,high_sugar,,
+P106,sweet,Rasmalai,Bengali,sweet,avoid,high_sugar,,
+P107,sweet,Jalebi,Pan-India,sweet,avoid,high_sugar_deep_fried,,
+P108,sweet,Suji halwa,Pan-India,sweet,avoid,high_sugar_fat,,
+P109,sweet,Gajar halwa,North Indian,sweet,avoid,high_sugar_fat,,
+P110,sweet,Moong dal halwa,North Indian,sweet,avoid,high_sugar_fat,,
+P111,sweet,Besan ladoo,Pan-India,sweet,avoid,high_sugar_fat,,
+P112,sweet,Motichoor ladoo,Pan-India,sweet,avoid,high_sugar,,
+P113,sweet,Kaju katli,Pan-India,sweet,avoid,high_sugar,,
+P114,sweet,Milk barfi,Pan-India,sweet,avoid,high_sugar,,
+P115,sweet,Peda,Pan-India,sweet,avoid,high_sugar,,
+P116,sweet,Mysore pak,South Indian,sweet,avoid,high_sugar_fat,,
+P117,sweet,Payasam,South Indian,sweet,avoid,high_sugar,,
+P118,sweet,Kheer,North Indian,sweet,avoid,high_sugar,,
+P119,sweet,Rabri,North Indian,sweet,avoid,high_sugar_fat,,
+P120,sweet,Sandesh,Bengali,sweet,limit,sugar,,
+P121,sweet,Mishti doi,Bengali,sweet,avoid,high_sugar,,
+P122,sweet,Dark chocolate (70 percent or more),Global and packaged,packaged,limit,sugar,Check label,
+P123,sweet,Milk chocolate,Global and packaged,packaged,avoid,high_sugar,,
+P124,sweetener,White sugar,Pan-India,raw,avoid,simple_sugar,,sweet
+P125,sweetener,Jaggery (gur),Pan-India,raw,avoid,simple_sugar,Still sugar; not a diabetic-safe substitute,sweet
+P126,sweetener,Honey,Pan-India,packaged,limit,simple_sugar,,sweet
+P127,sweetener,Brown sugar,Pan-India,raw,avoid,simple_sugar,,sweet
+P128,sweetener,Stevia,Global and packaged,packaged,prefer,,Check bulking agents on label,sweet
+P129,sweet,Sugar-free candy,Global and packaged,packaged,limit,sugar_alcohols,,
+P130,sweetener,Sucralose (artificial sweetener),Global and packaged,packaged,moderate,,,sweet
+P131,fruit,Dates (khajoor),Pan-India,raw,limit,high_sugar_fruit,,sweet
+P132,fruit,Raisins (kishmish),Pan-India,raw,limit,high_sugar_fruit,,sweet
+P133,beverage,Sweet tea (chai with sugar),Pan-India,home,avoid,added_sugar,,
+P134,beverage,Tea without sugar,Pan-India,home,prefer,,,
+P135,beverage,Filter coffee with sugar,South Indian,home,limit,added_sugar,,
+P136,beverage,Filter coffee without sugar,South Indian,home,prefer,,,
+P137,beverage,Packaged cold coffee,Pan-India,packaged,avoid,added_sugar,,
+P138,beverage,Packaged fruit juice,Pan-India,packaged,avoid,added_sugar,,
+P139,beverage,Fresh fruit juice (no sugar),Pan-India,home,limit,fructose,Fibre removed,
+P140,beverage,Sugarcane juice,Pan-India,street,avoid,simple_sugar,,
+P141,beverage,Coconut water,Pan-India,fresh,moderate,,,
+P142,beverage,Aam panna,North Indian,home,avoid,added_sugar,,
+P143,beverage,Nimbu pani with sugar,Pan-India,home,avoid,added_sugar,,
+P144,beverage,Nimbu pani without sugar,Pan-India,home,prefer,,,
+P145,beverage,Regular cola,Global and packaged,packaged,avoid,added_sugar,,
+P146,beverage,Diet cola,Global and packaged,packaged,moderate,artificial_sweetener,,
+P147,beverage,Lemon-lime soda,Global and packaged,packaged,avoid,added_sugar,,
+P148,beverage,Energy drink,Global and packaged,packaged,avoid,added_sugar_caffeine,,
+P149,beverage,Rooh Afza sharbat,North Indian,packaged,avoid,added_sugar,,
+P150,beverage,Sweet badam milk,North Indian,home,avoid,added_sugar,,
+P151,beverage,Malt drink (Horlicks or Bournvita type),Pan-India,packaged,avoid,added_sugar,,
+P152,beverage,Green tea (unsweetened),Global and Indian,home,prefer,,,
+P153,beverage,Black tea (unsweetened),Pan-India,home,prefer,,,
+P154,beverage,Herbal kadha (unsweetened),Pan-India,home,prefer,,,
+P155,beverage,Haldi doodh (no sugar),North Indian,home,prefer,,,
+P156,beverage,Protein shake with added sugar,Global and packaged,packaged,limit,added_sugar,,
+P157,fruit,Mango,Pan-India,seasonal,limit,high_sugar,Small portion only,
+P158,fruit,Banana (ripe),Pan-India,fresh,limit,high_sugar,,
+P159,fruit,Chikoo (sapota),Pan-India,fresh,limit,very_high_sugar,,
+P160,fruit,Custard apple (sitaphal),Pan-India,seasonal,limit,high_sugar,,
+P161,fruit,Grapes,Pan-India,fresh,limit,high_sugar,,
+P162,fruit,Watermelon,Pan-India,seasonal,moderate,high_glycemic_low_carb_per_serving,,
+P163,fruit,Papaya,Pan-India,fresh,prefer,,,
+P164,fruit,Guava,Pan-India,fresh,prefer,fibre,,
+P165,fruit,Apple (whole),Global and Indian,fresh,prefer,fibre,Eat whole not juiced,
+P166,fruit,Orange or mosambi (whole),Pan-India,fresh,prefer,fibre,,
+P167,fruit,Pomegranate,Pan-India,seasonal,prefer,,,
+P168,fruit,Jamun (Indian blackberry),Pan-India,seasonal,prefer,,,
+P169,fruit,Amla,Pan-India,fresh,prefer,,,
+P170,fruit,Litchi,Pan-India,seasonal,limit,high_sugar,,
+P171,fruit,Dried figs (anjeer),Pan-India,raw,limit,high_sugar_fruit,,
+P172,fruit,Pineapple,Pan-India,fresh,moderate,sugar,,
+P173,fruit,Kiwi,Global and Indian,fresh,prefer,fibre,,
+P174,fruit,Berries,Global and packaged,fresh,prefer,fibre,,
+P175,vegetable,Boiled potato,Pan-India,home,limit,high_glycemic,,
+P176,vegetable,Sweet potato,Pan-India,home,moderate,starchy,,
+P177,vegetable,Colocasia (arbi),Pan-India,home,moderate,starchy,,
+P178,vegetable,Yam (suran),Pan-India,home,moderate,starchy,,
+P179,vegetable,Raw jackfruit,South Indian,home,prefer,,,
+P180,vegetable,Ripe jackfruit,South Indian,home,limit,high_sugar,,
+P181,vegetable,Pumpkin (kaddu),Pan-India,home,prefer,,,
+P182,vegetable,Bottle gourd (lauki),Pan-India,home,prefer,,,
+P183,vegetable,Bitter gourd (karela),Pan-India,home,prefer,,,
+P184,vegetable,Fenugreek (methi),North Indian,home,prefer,,,
+P185,vegetable,Drumstick (moringa),South Indian,home,prefer,,,
+P186,vegetable,Spinach (palak),Pan-India,home,prefer,,,
+P187,vegetable,Cabbage,Pan-India,home,prefer,,,
+P188,vegetable,Cauliflower (gobhi),Pan-India,home,prefer,,,
+P189,vegetable,Okra (bhindi),Pan-India,home,prefer,,,
+P190,vegetable,Brinjal (baingan),Pan-India,home,prefer,,,
+P191,vegetable,Tomato,Pan-India,home,prefer,,,
+P192,vegetable,Onion,Pan-India,home,prefer,,,
+P193,vegetable,Carrot,Pan-India,home,moderate,some_sugar,,
+P194,vegetable,Beetroot,Pan-India,home,moderate,some_sugar,,
+P195,vegetable,Green peas (matar),Pan-India,home,moderate,starchy,,
+P196,vegetable,Sweet corn,Pan-India,home,limit,starchy,,
+P197,vegetable,Lotus stem (kamal kakdi),Pan-India,home,prefer,,,
+P198,vegetable,Raw banana,Pan-India,home,moderate,starchy,,
+P199,vegetable,Cluster beans (gawar),North Indian,home,prefer,,,
+P200,mixed,Aloo gobi,North Indian,home,moderate,potato,,vegetable
+P201,mixed,Aloo matar,North Indian,home,limit,potato_fat,,vegetable
+P202,mixed,Baingan bharta,North Indian,home,prefer,,,vegetable
+P203,mixed,Bhindi masala,North Indian,home,prefer,,,vegetable
+P204,mixed,Lauki kofta,North Indian,restaurant,limit,deep_fried,,vegetable
+P205,mixed,Avial,South Indian,home,prefer,coconut_fat,,vegetable
+P206,mixed,Thoran,Kerala,home,prefer,,,vegetable
+P207,mixed,Kootu,South Indian,home,prefer,,,vegetable
+P208,mixed,Puttu with kadala (chana),Kerala,home,moderate,rice_carb,,vegetable
+P209,mixed,Chicken curry (home low oil),Pan-India,home,prefer,,,nonveg
+P210,mixed,Mutton curry,North Indian,restaurant,limit,saturated_fat,,nonveg
+P211,mixed,Fish curry,South and Bengali,home,prefer,omega3,,nonveg
+P212,mixed,Fried fish,Pan-India,street,limit,deep_fried,,nonveg
+P213,nonveg,Boiled egg,Pan-India,home,prefer,protein,,
+P214,mixed,Egg bhurji,Pan-India,home,prefer,protein,Limit added butter,nonveg
+P215,nonveg,Tandoori chicken,North Indian,restaurant,prefer,protein,,
+P216,nonveg,Chicken tikka,North Indian,restaurant,prefer,protein,,
+P217,mixed,Seekh kebab,North Indian,restaurant,limit,fat,,nonveg
+P218,mixed,Butter chicken,North Indian,restaurant,avoid,cream_butter,,nonveg
+P219,mixed,Chicken 65,South Indian,restaurant,limit,deep_fried,,nonveg
+P220,nonveg,Grilled prawns,Coastal Indian,restaurant,prefer,protein,,
+P221,mixed,Fried chicken,Pan-India,restaurant,avoid,deep_fried_refined,,nonveg
+P222,mixed,Mutton keema,North Indian,home,limit,saturated_fat,,nonveg
+P223,mixed,Chettinad chicken,South Indian,home,moderate,,Watch oil,nonveg
+P224,mixed,Chicken biryani,North Indian,restaurant,avoid,refined_rice_fat,,
+P225,mixed,Vegetable biryani,North Indian,restaurant,limit,refined_rice_fat,,
+P226,mixed,Pulao,North Indian,home,limit,rice_carb,,
+P227,mixed,Lemon rice (chitranna),South Indian,home,limit,rice_carb,,
+P228,mixed,Bisi bele bath,South Indian,home,limit,rice_carb,,
+P229,mixed,Rajma chawal,North Indian,home,limit,rice_carb,Use brown rice or roti to reduce load,
+P230,mixed,Chole bhature,North Indian,restaurant,avoid,deep_fried_maida,,
+P231,mixed,Litti chokha,Bihar,home,moderate,refined_fat,,
+P232,mixed,Sarson ka saag with makki roti,Punjab,home,moderate,fibre,,
+P233,mixed,Samosa,Pan-India,street,avoid,deep_fried_maida_potato,,
+P234,mixed,Aloo tikki,Pan-India,street,limit,deep_fried_potato,,
+P235,mixed,Onion pakora,Pan-India,street,limit,deep_fried,,
+P236,mixed,Bhel puri,Pan-India,street,limit,puffed_rice_sugar_chutney,,
+P237,mixed,Pani puri,Pan-India,street,limit,sweet_chutney_potato,,
+P238,mixed,Sev puri,Pan-India,street,limit,sugar_fried,,
+P239,mixed,Dahi puri,Pan-India,street,limit,sugar_fried,,
+P240,mixed,Steamed momos,Indo-Chinese,street,limit,refined_maida,,
+P241,mixed,Fried momos,Indo-Chinese,street,avoid,deep_fried_maida,,
+P242,mixed,Moong dal chilla,North Indian,home,prefer,protein_fibre,,
+P243,mixed,Idli with sambar,South Indian,home,moderate,fermented_rice_lentil,,
+P244,mixed,Chole kulche (home),North Indian,home,limit,refined_maida,,
+P245,snack,Potato chips,Global and packaged,packaged,avoid,fried_sodium,,
+P246,snack,Kurkure type puffs,Pan-India,packaged,avoid,fried_refined,,
+P247,snack,Bhujia,Pan-India,packaged,limit,fried_refined,,
+P248,snack,Namkeen mixture,Pan-India,packaged,limit,fried_sodium,,
+P249,snack,Roasted chana,Pan-India,packaged,prefer,protein_fibre,,
+P250,snack,Roasted makhana (fox nut),Pan-India,packaged,prefer,,Use light seasoning,
+P251,snack,Roasted peanuts,Pan-India,packaged,prefer,,,
+P252,snack,Air-popped popcorn,Global,home,prefer,fibre,,
+P253,snack,Flavoured popcorn,Global and packaged,packaged,limit,sugar_fat,,
+P254,bakery,Parle-G type glucose biscuit,Pan-India,packaged,avoid,refined_carb_sugar,,snack
+P255,bakery,Marie biscuit,Pan-India,packaged,limit,refined_carb,,snack
+P256,bakery,Good Day type butter biscuit,Pan-India,packaged,avoid,refined_carb_sugar_fat,,snack
+P257,bakery,Digestive biscuit,Global and packaged,packaged,limit,refined_carb,,snack
+P258,bakery,Cream-filled biscuit,Global and packaged,packaged,avoid,refined_carb_sugar_fat,,snack
+P259,bakery,Khari or rusk,Pan-India,packaged,limit,refined_carb_fat,,snack
+P260,bakery,Cake,Pan-India,bakery,avoid,refined_carb_sugar,,snack
+P261,bakery,Pastry,Pan-India,bakery,avoid,refined_carb_sugar_fat,,snack
+P262,bakery,Muffin,Global and bakery,bakery,avoid,refined_carb_sugar,,snack
+P263,bakery,Donut,Global and bakery,bakery,avoid,refined_carb_sugar_fat,,snack
+P264,bakery,Cookies,Global and packaged,packaged,avoid,refined_carb_sugar,,snack
+P265,bakery,Cream roll or bakery puff,Pan-India,bakery,avoid,refined_carb_sugar_fat,,snack
+P266,snack,Protein bar,Global and packaged,packaged,moderate,label_check,Many contain added sugar,
+P267,snack,Nachos,Global and packaged,packaged,avoid,fried_refined_sodium,,
+P268,condiment,Refined vegetable oil,Pan-India,raw,limit,fat,,
+P269,condiment,Mustard oil,North and East Indian,raw,moderate,fat,,
+P270,condiment,Coconut oil,South Indian,raw,limit,saturated_fat,,
+P271,condiment,Olive oil,Global,raw,prefer,monounsaturated_fat,,
+P272,condiment,Sunflower oil,Pan-India,raw,moderate,fat,,
+P273,condiment,Mayonnaise,Global and packaged,packaged,limit,fat,,
+P274,condiment,Tomato ketchup,Global and packaged,packaged,limit,added_sugar_sodium,,
+P275,condiment,Pickle (achar),Pan-India,packaged,limit,sodium,,
+P276,condiment,Coconut chutney,South Indian,home,moderate,fat,,
+P277,condiment,Mint chutney,North Indian,home,prefer,,,
+P278,condiment,Sweet tamarind chutney,Pan-India,home,limit,added_sugar,,
+P279,condiment,Soy sauce,Indo-Chinese,packaged,limit,sodium,,
+P280,condiment,Schezwan sauce,Indo-Chinese,packaged,limit,sodium_sugar,,
+P281,condiment,Vinegar,Global,raw,prefer,,,
+P282,nuts,Almonds,Global and Indian,raw,prefer,monounsaturated_fat,,
+P283,nuts,Walnuts,Global and Indian,raw,prefer,omega3,,
+P284,nuts,Raw peanuts,Pan-India,raw,prefer,protein_fat,,
+P285,nuts,Cashews,Pan-India,raw,moderate,fat,,
+P286,nuts,Flaxseeds,Global and Indian,raw,prefer,fibre_omega3,,
+P287,nuts,Chia seeds,Global,raw,prefer,fibre,,
+P288,nuts,Pumpkin seeds,Global and Indian,raw,prefer,magnesium,,
+P289,nuts,Sunflower seeds,Global and Indian,raw,prefer,fat,,
+P290,nuts,Fresh coconut,South Indian,fresh,moderate,fat,,
+P291,nuts,Dry desiccated coconut,Pan-India,packaged,limit,sugar_fat,,
+B001,snack,Banana chips (Nendran style),Kerala,packaged,limit,fried_high_fat,,
+B002,snack,Cheese puffs (puffcorn type),Pan-India,packaged,avoid,fried_refined_sodium,,
+B003,snack,Fryums,Pan-India,packaged,limit,fried_sodium,,
+B004,snack,Healthy snacks (baked or millet based),Pan-India,packaged,moderate,label_check,Check fibre and added sugar,
+B005,beverage,Campa Cola type soft drink,Pan-India,packaged,avoid,added_sugar,,
+B006,beverage,Gold Spot type orange soft drink,Pan-India,packaged,avoid,added_sugar,,
+B007,beverage,Sweetened ginger ale,Global and packaged,packaged,avoid,added_sugar,,
+B008,beverage,Diet or zero sugar cola,Global and packaged,packaged,moderate,artificial_sweetener,,
+B009,beverage,Hydration or electrolyte drink,Global and packaged,packaged,limit,added_sugar_sodium,,
+B010,beverage,Packaged mango drink,Pan-India,packaged,avoid,added_sugar,,
+B011,beverage,Soy milk (unsweetened),Global and packaged,packaged,prefer,protein,,
+B012,beverage,Soy milk (sweetened),Global and packaged,packaged,limit,added_sugar,,
+B013,beverage,Bottled iced tea,Global and packaged,packaged,avoid,added_sugar,,
+B014,beverage,Hot chocolate mix,Global and packaged,packaged,avoid,added_sugar,,
+B015,beverage,Herbal infusion tea (unsweetened),Global and packaged,packaged,prefer,,,
+B016,beverage,Masala chai sachet premix (with sugar),Pan-India,packaged,avoid,added_sugar,,
+B017,beverage,Instant coffee premix (with sugar),Pan-India,packaged,limit,added_sugar,,
+B018,beverage,Sweetened packaged coconut drink,Pan-India,packaged,limit,added_sugar,,
+B019,sweet,Kinder Joy chocolate egg,Global and packaged,packaged,avoid,high_sugar,,
+B020,sweet,KitKat wafer bar,Global and packaged,packaged,avoid,high_sugar,,
+B021,sweet,Cadbury Dairy Milk bar,Global and packaged,packaged,avoid,high_sugar,,
+B022,sweet,Cadbury Gems candy coated chocolates,Global and packaged,packaged,avoid,high_sugar,,
+B023,sweet,Sugar-free chewing gum,Global and packaged,packaged,prefer,sugar_alcohols,,
+B024,snack,Energy bars,Global and packaged,packaged,moderate,label_check,Many contain added sugar,sweet
+B025,sweet,Hard boiled candy,Global and packaged,packaged,avoid,high_sugar,,
+B026,instant,Frozen veg snacks (samosa rolls and nuggets),Global and packaged,packaged,avoid,fried_refined,,
+B027,instant,Frozen non-veg snacks,Pan-India,packaged,avoid,fried_refined_sodium,,
+B028,instant,Packaged soup,Pan-India,packaged,limit,sodium,,
+B029,instant,Ready to eat meals,Pan-India,packaged,limit,sodium_refined_carb,,
+B030,instant,Idli and dosa batter (packaged),South Indian,packaged,moderate,fermented_carb,,
+B031,instant,Cake or dessert mix,Global and packaged,packaged,avoid,added_sugar,,
+B032,condiment,Pasta sauce (packaged),Global and packaged,packaged,limit,sugar_sodium,,instant
+B033,condiment,Jam and fruit spread,Global and packaged,packaged,avoid,added_sugar,,
+B034,condiment,Peanut butter (sweetened),Global and packaged,packaged,limit,added_sugar,,
+B035,condiment,Peanut butter (no added sugar),Global and packaged,packaged,prefer,,,
+B036,condiment,Chyawanprash,Ayurvedic,packaged,avoid,added_sugar,,
+B037,condiment,Ready cooking sauce or gravy paste,Pan-India,packaged,limit,sodium_refined_fat,,
+B038,condiment,Dips and salad dressings,Global and packaged,packaged,limit,fat_sugar,,
+B039,condiment,Asian sauces (soy and chilli),Indo-Chinese,packaged,limit,sodium,,
+B040,condiment,Ready spice blend (masala mix),Pan-India,packaged,moderate,sodium_check,,
+B041,condiment,Salt (table rock or low sodium),Pan-India,raw,limit,sodium,Low sodium salt is a substitute to check,
+B042,condiment,Blended cooking oil,Pan-India,raw,moderate,fat,,
+B043,ice,Regular ice cream tub,Pan-India,packaged,avoid,added_sugar_fat,,
+B044,ice,Sugar-free or guilt-free ice cream,Pan-India,packaged,moderate,sugar_alcohols,,
+B045,ice,Ice cream cones and sticks,Pan-India,packaged,avoid,added_sugar_fat,,
+B046,bakery,Healthy and digestive biscuits,Pan-India,packaged,limit,refined_carb,,
+B047,bakery,Oats or sugar-free biscuits,Pan-India,packaged,moderate,label_check,,
+B048,bakery,Baking soda or baking powder,Pan-India,raw,moderate,,,
+B049,bakery,Lotus Biscoff type caramelised biscuit,Global and packaged,packaged,avoid,refined_carb_sugar,,
+B050,grain,Daliya (broken wheat),Pan-India,raw,moderate,fibre,,cereal
+B051,nuts,Roasted and salted pistachios,Global and packaged,packaged,prefer,,,cereal
+B052,cereal,Sweetened kids cereal,Pan-India,packaged,avoid,added_sugar,,
+B053,snack,Dry fruit snack mix,Pan-India,packaged,limit,high_sugar,,cereal
+B054,grain,Millet flour mix (ragi and jowar),Pan-India,raw,prefer,fibre,,
+B055,grain,Maida-free atta (verify label claim),Pan-India,packaged,moderate,label_check,Verify the maida-free claim on the label,
+B056,pulse,Dry rajma and chhole packs,Pan-India,raw,prefer,protein_fibre,,
+B057,beverage,Flavoured ready milkshake,Pan-India,packaged,avoid,added_sugar,,dairy
+B058,beverage,Packaged sweet lassi,North Indian,packaged,avoid,added_sugar,,dairy
+B059,dairy,Cream and whitener,Pan-India,packaged,limit,saturated_fat,,
+B060,dairy,Plant-based milk and cheese,Global and packaged,packaged,moderate,label_check,,
+B061,nonveg,Sausage salami and ham,Global and packaged,packaged,avoid,sodium_saturated_fat,,
+B062,pulse,Plant-based meat,Global and packaged,packaged,moderate,label_check,,nonveg
+B063,nonveg,Frozen chicken (processed),Pan-India,packaged,limit,sodium,,
