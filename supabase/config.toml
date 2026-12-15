@@ -1,0 +1,35 @@
+# Minimal Supabase CLI config. `supabase init` would generate a fuller one; these are the parts this project relies on.
+project_id = "thali-sense"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 16
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enabled = true
+site_url = "http://localhost:8000"
+additional_redirect_urls = ["http://localhost:8000", "https://*.github.io", "https://*.vercel.app", "https://*.netlify.app"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[functions.product]
+verify_jwt = false   # public: anyone can look up a barcode
+
+[functions.read-label]
+verify_jwt = true    # signed-in users only (costs money per call)
+
+[functions.submit-product]
+verify_jwt = true
