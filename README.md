@@ -12,22 +12,6 @@ A food guide web app for people with type 2 diabetes, built around everyday Indi
 
 Not medical advice. See the disclaimer in the app footer.
 
-## Run it locally
-
-No build step. Any static server works:
-
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
-
-The camera only works on `https://` or `http://localhost`. To test the scanner on your phone, deploy it (below) or use a tunnel such as `npx localtunnel --port 8000`.
-
-## Deploy (free)
-
-- **GitHub Pages**: push to `main`, then Settings → Pages → Source: GitHub Actions. The workflow in `.github/workflows/pages.yml` does the rest.
-- **Vercel / Netlify / Cloudflare Pages**: import the repo, no build command, output directory `.`.
-- **Netlify Drop**: drag this folder onto https://app.netlify.com/drop for an instant HTTPS link.
 
 ## Project layout
 
@@ -54,7 +38,7 @@ docs/BACKEND_PLAN.md    plan for the backend and next features
 docs/DESIGN.md          design system: colours, type, components
 ```
 
-## Backend (optional, free tier)
+## Backend 
 
 The app works without a backend. Turn it on to get email sign-in, sync across devices, a shared product cache, reading labels from a photo, and letting people add missing products.
 
