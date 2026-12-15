@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "strict": true },
+  "tasks": { "test": "deno test --allow-env --allow-read ../tests/functions_test.ts" }
+}
